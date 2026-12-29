@@ -32,22 +32,22 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by National Bank of Angola — 210 rates, first 60 shown. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-28 by National Bank of Angola — 210 rates, first 60 shown. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | AOA | buy | 248.57742 |
 | AED | AOA | reference | 248.57742 |
 | AED | AOA | sell | 248.57742 |
-| ALL | AOA | buy | 10.97356 |
-| ALL | AOA | reference | 10.97356 |
-| ALL | AOA | sell | 10.97356 |
-| ARS | AOA | buy | 0.56017 |
-| ARS | AOA | reference | 0.56017 |
-| ARS | AOA | sell | 0.56017 |
-| AUD | AOA | buy | 592.74167 |
-| AUD | AOA | reference | 592.74167 |
-| AUD | AOA | sell | 592.74167 |
+| ALL | AOA | buy | 10.9762 |
+| ALL | AOA | reference | 10.9762 |
+| ALL | AOA | sell | 10.9762 |
+| ARS | AOA | buy | 0.56035 |
+| ARS | AOA | reference | 0.56035 |
+| ARS | AOA | sell | 0.56035 |
+| AUD | AOA | buy | 594.05296 |
+| AUD | AOA | reference | 594.05296 |
+| AUD | AOA | sell | 594.05296 |
 | BGN | AOA | buy | 498.36245 |
 | BGN | AOA | reference | 498.36245 |
 | BGN | AOA | sell | 498.36245 |
@@ -57,45 +57,45 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | BOB | AOA | buy | 78.16781 |
 | BOB | AOA | reference | 78.16781 |
 | BOB | AOA | sell | 78.16781 |
-| BRL | AOA | buy | 160.85838 |
-| BRL | AOA | reference | 160.85838 |
-| BRL | AOA | sell | 160.85838 |
+| BRL | AOA | buy | 161.00873 |
+| BRL | AOA | reference | 161.00873 |
+| BRL | AOA | sell | 161.00873 |
 | BSD | AOA | buy | 913 |
 | BSD | AOA | reference | 913 |
 | BSD | AOA | sell | 913 |
 | BWP | AOA | buy | 63.81893 |
 | BWP | AOA | reference | 63.81893 |
 | BWP | AOA | sell | 63.81893 |
-| CAD | AOA | buy | 635.43987 |
-| CAD | AOA | reference | 635.43987 |
-| CAD | AOA | sell | 635.43987 |
-| CDF | AOA | buy | 0.40092 |
-| CDF | AOA | reference | 0.40092 |
-| CDF | AOA | sell | 0.40092 |
-| CHF | AOA | buy | 1055.12539 |
-| CHF | AOA | reference | 1055.12539 |
-| CHF | AOA | sell | 1055.12539 |
-| CNY | AOA | buy | 136.61529 |
-| CNY | AOA | reference | 136.61529 |
-| CNY | AOA | sell | 136.61529 |
+| CAD | AOA | buy | 635.70533 |
+| CAD | AOA | reference | 635.70533 |
+| CAD | AOA | sell | 635.70533 |
+| CDF | AOA | buy | 0.39614 |
+| CDF | AOA | reference | 0.39614 |
+| CDF | AOA | sell | 0.39614 |
+| CHF | AOA | buy | 1056.46841 |
+| CHF | AOA | reference | 1056.46841 |
+| CHF | AOA | sell | 1056.46841 |
+| CNY | AOA | buy | 136.63574 |
+| CNY | AOA | reference | 136.63574 |
+| CNY | AOA | sell | 136.63574 |
 | CRC | AOA | buy | 2.05164 |
 | CRC | AOA | reference | 2.05164 |
 | CRC | AOA | sell | 2.05164 |
 | CUP | AOA | buy | 38.04167 |
 | CUP | AOA | reference | 38.04167 |
 | CUP | AOA | sell | 38.04167 |
-| CVE | AOA | buy | 8.90193 |
-| CVE | AOA | reference | 8.90193 |
-| CVE | AOA | sell | 8.90193 |
-| CZK | AOA | buy | 39.79219 |
-| CZK | AOA | reference | 39.79219 |
-| CZK | AOA | sell | 39.79219 |
-| DKK | AOA | buy | 130.3969 |
-| DKK | AOA | reference | 130.3969 |
-| DKK | AOA | sell | 130.3969 |
-| EEK | AOA | buy | 62.29573 |
-| EEK | AOA | reference | 62.29573 |
-| EEK | AOA | sell | 62.29573 |
+| CVE | AOA | buy | 8.89465 |
+| CVE | AOA | reference | 8.89465 |
+| CVE | AOA | sell | 8.89465 |
+| CZK | AOA | buy | 39.73764 |
+| CZK | AOA | reference | 39.73764 |
+| CZK | AOA | sell | 39.73764 |
+| DKK | AOA | buy | 130.39318 |
+| DKK | AOA | reference | 130.39318 |
+| DKK | AOA | sell | 130.39318 |
+| EEK | AOA | buy | 62.29531 |
+| EEK | AOA | reference | 62.29531 |
+| EEK | AOA | sell | 62.29531 |
 
 </details>
 
